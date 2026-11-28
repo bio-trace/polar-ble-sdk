@@ -130,3 +130,5 @@ Prefer the migration guide that matches the major version the project is moving 
 - Documentation guides: [documentation/](documentation/)
 - Known issues: [documentation/KnownIssues.md](documentation/KnownIssues.md)
 - Platform notes: [Android](sources/Android/AGENTS.md), [iOS](sources/iOS/AGENTS.md)
+
+For shared Thalos context and cross-repo decisions, see the [workspace guide](https://github.com/bio-trace/thalos/blob/main/AGENTS.md) and run `python3 scripts/adr_catalog.py --repo polar-ble-sdk` from the sibling `thalos` checkout.
